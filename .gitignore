@@ -1,0 +1,5 @@
+venv/
+
+
+# Ignore the dataset folder
+LIDC-IDRI-Preprocessing-master/LIDC-IDRI/
